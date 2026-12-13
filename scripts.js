@@ -1,5 +1,4 @@
-const API_URL = "https://stockflow-pro-cuak.onrender.com";
-let config = {};
+const API_URL = "https://stockflow-pro-cuak.onrender.com/API";
 let sessao = null;
 let produtosCache = [];
 let scannerAtivo = null;
@@ -11,21 +10,6 @@ let vendaDirecaoPreco = null;
 
 let graficoLinear = null;
 let graficoRosca = null;
-
-async function conectarBackend() {
-    try {
-        const resposta = await fetch(`${API_URL}/config`);
-        
-        if (!resposta.ok) {
-            throw new Error(`Erro HTTP: ${resposta.status}`);
-        }
-
-        config = await resposta.json();
-        console.log("Integração concluída! Dados recebidos:", config);
-    } catch (erro) {
-        console.error("Falha ao conectar com o Render:", erro);
-    }
-}
 
 conectarBackend();
 
