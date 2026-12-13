@@ -11,8 +11,6 @@ let vendaDirecaoPreco = null;
 let graficoLinear = null;
 let graficoRosca = null;
 
-conectarBackend();
-
 function mostrarToast(msg) {
     const el = document.getElementById("toastFeedback");
     el.textContent = msg;
