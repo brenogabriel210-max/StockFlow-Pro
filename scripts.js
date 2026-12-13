@@ -1,4 +1,4 @@
-const API_URL = "https://stockflow-pro-cuak.onrender.com/API";
+const API_URL = "https://stockflow-pro-cuak.onrender.com";
 let sessao = null;
 let produtosCache = [];
 let scannerAtivo = null;
